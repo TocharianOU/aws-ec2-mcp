@@ -1,0 +1,11 @@
+{
+  "name": "aws-ec2-mcp",
+  "version": "1.0.1",
+  "description": "AWS EC2 MCP Server – instance inventory, security group exposure analysis, and console output forensics",
+  "transport": ["stdio", "http-streamable"],
+  "tools": [
+    { "name": "describe_instances", "description": "List EC2 instances with full detail including IPs, SGs, IAM profile, and optional user-data forensics" },
+    { "name": "describe_security_groups", "description": "Analyze security group rules for dangerous internet exposure (SSH/RDP/DB open to 0.0.0.0/0)" },
+    { "name": "get_instance_console_output", "description": "Retrieve boot/system logs and scan for suspicious patterns: auth failures, reverse shells, cryptominers" }
+  ]
+}
